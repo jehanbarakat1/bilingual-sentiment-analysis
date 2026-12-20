@@ -1,0 +1,44 @@
+{
+  "accuracy": 0.65963,
+  "macro_f1": 0.64156,
+  "macro_recall": 0.6377,
+  "per_class": {
+    "negative": {
+      "precision": 0.57089,
+      "recall": 0.5367,
+      "f1": 0.55327,
+      "support": 1703
+    },
+    "neutral": {
+      "precision": 0.65579,
+      "recall": 0.69045,
+      "f1": 0.67268,
+      "support": 4106
+    },
+    "positive": {
+      "precision": 0.71198,
+      "recall": 0.68595,
+      "f1": 0.69872,
+      "support": 3146
+    }
+  },
+  "confusion_matrix": [
+    [
+      914,
+      643,
+      146
+    ],
+    [
+      544,
+      2835,
+      727
+    ],
+    [
+      143,
+      845,
+      2158
+    ]
+  ],
+  "mode": "raw",
+  "tau_applied": 0.0
+}

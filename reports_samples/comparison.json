@@ -1,0 +1,151 @@
+{
+  "overall": {
+    "raw_balanced_macro_f1": 0.64095,
+    "ar_calibrated_en_raw_balanced_macro_f1": 0.64221
+  },
+  "arabic": {
+    "model_raw": {
+      "accuracy": 0.81737,
+      "macro_f1": 0.64035,
+      "macro_recall": 0.65262,
+      "per_class": {
+        "negative": {
+          "precision": 0.80307,
+          "recall": 0.8802,
+          "f1": 0.83987,
+          "support": 2020
+        },
+        "neutral": {
+          "precision": 0.18681,
+          "recall": 0.25185,
+          "f1": 0.21451,
+          "support": 270
+        },
+        "positive": {
+          "precision": 0.91179,
+          "recall": 0.8258,
+          "f1": 0.86667,
+          "support": 3054
+        }
+      },
+      "confusion_matrix": [
+        [
+          1778,
+          90,
+          152
+        ],
+        [
+          110,
+          68,
+          92
+        ],
+        [
+          326,
+          206,
+          2522
+        ]
+      ],
+      "mode": "raw"
+    },
+    "model_calibrated_tau_0_25": {
+      "accuracy": 0.80876,
+      "macro_f1": 0.64285,
+      "macro_recall": 0.66493,
+      "per_class": {
+        "negative": {
+          "precision": 0.8075,
+          "recall": 0.87426,
+          "f1": 0.83955,
+          "support": 2020
+        },
+        "neutral": {
+          "precision": 0.18065,
+          "recall": 0.31111,
+          "f1": 0.22857,
+          "support": 270
+        },
+        "positive": {
+          "precision": 0.91828,
+          "recall": 0.80943,
+          "f1": 0.86042,
+          "support": 3054
+        }
+      },
+      "confusion_matrix": [
+        [
+          1766,
+          117,
+          137
+        ],
+        [
+          103,
+          84,
+          83
+        ],
+        [
+          318,
+          264,
+          2472
+        ]
+      ],
+      "mode": "logit_adjusted",
+      "tau": 0.25
+    }
+  },
+  "english": {
+    "model_raw": {
+      "accuracy": 0.65963,
+      "macro_f1": 0.64156,
+      "macro_recall": 0.6377,
+      "per_class": {
+        "negative": {
+          "precision": 0.57089,
+          "recall": 0.5367,
+          "f1": 0.55327,
+          "support": 1703
+        },
+        "neutral": {
+          "precision": 0.65579,
+          "recall": 0.69045,
+          "f1": 0.67268,
+          "support": 4106
+        },
+        "positive": {
+          "precision": 0.71198,
+          "recall": 0.68595,
+          "f1": 0.69872,
+          "support": 3146
+        }
+      },
+      "confusion_matrix": [
+        [
+          914,
+          643,
+          146
+        ],
+        [
+          544,
+          2835,
+          727
+        ],
+        [
+          143,
+          845,
+          2158
+        ]
+      ],
+      "mode": "raw",
+      "tau_applied": 0.0
+    }
+  },
+  "svm": {},
+  "svm_discovery": {
+    "n01_root": "/kaggle/input/notebooks/jehanbarakat/01-data-and-baseline-ipynb/artifacts_v2/01_data",
+    "found": {},
+    "missing_languages": [
+      "ar",
+      "en"
+    ],
+    "skipped_status": "non_blocking_skip"
+  }
+}

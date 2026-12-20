@@ -1,0 +1,31 @@
+{
+  "arabic_inference_config": {
+    "language": "ar",
+    "calibration_method": "logit_adjustment",
+    "tau": 0.25,
+    "applied_to_english": false,
+    "source_notebook": "notebook_02_calibration"
+  },
+  "english_inference_config": {
+    "language": "en",
+    "calibration_method": "none",
+    "tau": 0.0,
+    "applied_to_english": false,
+    "note": "No independent English calibration performed; raw logits used."
+  },
+  "prior_source": "n02_val_ar_labels",
+  "priors": [
+    0.377878,
+    0.050721,
+    0.571402
+  ],
+  "test_metrics": {
+    "raw_macro_f1": 0.64035,
+    "calibrated_macro_f1": 0.64285,
+    "delta_macro_f1": 0.0025,
+    "raw_neu_f1": 0.21451,
+    "calibrated_neu_f1": 0.22857
+  },
+  "n02_model_revision": "016fb9d6768f522a59c6e0d2d5d5d43a4e1bff60",
+  "n02_revision_pinned_sha": true
+}
